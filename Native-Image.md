@@ -19,6 +19,7 @@ This entire process is called building an image (or the image build time) to cle
 Native Image can be added to GraalVM with the GraalVM Updater tool.
 
 Run this command to install Native Image:
+
 gu install native-image
 
 
